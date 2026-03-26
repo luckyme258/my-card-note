@@ -1,0 +1,15 @@
+{
+  "type": "事件卡",
+  "title": "季节循环",
+  "summary": "每个季节结束时一切重置，Rhen变回十八岁。",
+  "key_points": [
+    "伤口愈合",
+    "血迹消失",
+    "女孩消失",
+    "季节重启"
+  ],
+  "source": {
+    "title": "A Curse So Dark and Lonely",
+    "author": "Brigid Kemmerer"
+  }
+}

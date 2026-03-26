@@ -1,0 +1,15 @@
+{
+  "type": "角色卡",
+  "title": "Grey",
+  "summary": "Rhen的护卫指挥官，忠诚且冷静。",
+  "key_points": [
+    "护卫指挥官",
+    "外表未变但眼神黯淡",
+    "独自跟随Rhen"
+  ],
+  "quote": "Grey raises an arm and draws his sleeve back. A long knife wound still bleeds down into his hand, a slow trickle of crimson.",
+  "source": {
+    "title": "A Curse So Dark and Lonely",
+    "author": "Brigid Kemmerer"
+  }
+}
